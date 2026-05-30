@@ -245,7 +245,6 @@ fn analyze_csv(file_path: &str) -> Result<(), Box<dyn Error>> {
 
             if result.first_detected_anomalies.len() < 10 {
                 result.first_detected_anomalies.push(record);
-                continue;
             }
         }
 
